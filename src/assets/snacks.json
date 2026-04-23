@@ -1,0 +1,532 @@
+[
+  {
+    "id": "butter_cookie",
+    "name": "Butter Cookies",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.VHa0-oilw6Vshx4gy01GmQHaHI?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Classic buttery cookies perfect with any coffee",
+    "ingredients": [
+      "200g butter (softened)",
+      "100g sugar",
+      "1 egg yolk",
+      "250g all-purpose flour",
+      "1 tsp vanilla extract",
+      "Pinch of salt"
+    ],
+    "steps": [
+      "Cream butter and sugar until light and fluffy",
+      "Add egg yolk and vanilla, mix well",
+      "Gradually add flour and salt, mix until combined",
+      "Roll dough and cut into shapes",
+      "Bake at 180°C for 12-15 minutes until golden",
+      "Cool on wire rack before serving"
+    ],
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": [1, 2, 3, 4]
+  },
+  {
+    "id": "banana_muffin",
+    "name": "Banana Muffins",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.O1y3zmxZTZ9RnR_wSsvx-wHaHZ?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Moist and fluffy banana muffins",
+    "ingredients": [
+      "3 ripe bananas (mashed)",
+      "75g melted butter",
+      "100g sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "1 tsp baking soda",
+      "Pinch of salt",
+      "190g all-purpose flour"
+    ],
+    "steps": [
+      "Preheat oven to 175°C and line muffin tin",
+      "Mash bananas in a large bowl",
+      "Mix in melted butter, sugar, egg, and vanilla",
+      "Add baking soda and salt, stir",
+      "Fold in flour until just combined",
+      "Fill muffin cups 2/3 full",
+      "Bake for 20-25 minutes until golden"
+    ],
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": [3, 5, 10, 11]
+  },
+  {
+    "id": "chocolate_brownie",
+    "name": "Chocolate Brownies",
+    "image": "https://tse2.mm.bing.net/th/id/OIP.FYIeEvZJkWTR29bUrTRMFQHaHL?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Rich and fudgy chocolate brownies",
+    "ingredients": [
+      "200g dark chocolate",
+      "175g butter",
+      "325g sugar",
+      "3 eggs",
+      "75g all-purpose flour",
+      "40g cocoa powder",
+      "Pinch of salt"
+    ],
+    "steps": [
+      "Preheat oven to 180°C and line baking pan",
+      "Melt chocolate and butter together",
+      "Whisk in sugar until smooth",
+      "Add eggs one at a time, mixing well",
+      "Fold in flour, cocoa, and salt",
+      "Pour into pan and bake for 25-30 minutes",
+      "Cool completely before cutting"
+    ],
+    "video": "https://www.youtube.com/embed/S-2lgr4O03E",
+    "pairings": [5, 6, 12, 20]
+  },
+  {
+    "id": "croissant",
+    "name": "Butter Croissants",
+    "image": "https://th.bing.com/th/id/OIP.mm0UGOYWGBbcdO7LBXSFiwHaE8?w=302&h=201&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Flaky, buttery French pastry",
+    "ingredients": [
+      "500g bread flour",
+      "10g salt",
+      "80g sugar",
+      "10g instant yeast",
+      "300ml milk",
+      "250g cold butter (for laminating)"
+    ],
+    "steps": [
+      "Make dough with flour, salt, sugar, yeast, and milk",
+      "Rest dough in fridge for 1 hour",
+      "Roll out and laminate with butter (3 folds)",
+      "Chill between each fold",
+      "Roll out and cut into triangles",
+      "Roll up from wide end to point",
+      "Proof for 2 hours, then bake at 200°C for 15-20 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": [1, 2, 4, 22]
+  },
+  {
+    "id": "blueberry_scone",
+    "name": "Blueberry Scones",
+    "image": "https://i1.wp.com/letthebakingbegin.com/wp-content/uploads/2019/05/Blueberry-Scones-are-fluffy-crispy-and-bursting-with-delicious-blueberries.-The-perfect-breakfast-or-a-midday-snack.-1-3.jpg?resize=600%2C900&ssl=1",
+    "description": "Tender scones with fresh blueberries",
+    "ingredients": [
+      "300g all-purpose flour",
+      "75g sugar",
+      "1 tbsp baking powder",
+      "1/2 tsp salt",
+      "115g cold butter (cubed)",
+      "180ml heavy cream",
+      "1 egg",
+      "150g fresh blueberries"
+    ],
+    "steps": [
+      "Preheat oven to 200°C",
+      "Mix flour, sugar, baking powder, and salt",
+      "Cut in cold butter until crumbly",
+      "Mix cream and egg, add to dry ingredients",
+      "Gently fold in blueberries",
+      "Pat dough into circle, cut into wedges",
+      "Bake for 18-20 minutes until golden"
+    ],
+    "video": "https://www.youtube.com/embed/Wb2aPo3BtP0?si=2IpjGCYIiAREFHuM",
+    "pairings": [3, 7, 15, 22]
+  },
+  {
+    "id": "cinnamon_roll",
+    "name": "Cinnamon Rolls",
+    "image": "https://tse1.mm.bing.net/th/id/OIP._JHacOoRUSb-1zHa4_KLAwHaGv?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Soft rolls with cinnamon sugar swirl",
+    "ingredients": [
+      "500g all-purpose flour",
+      "75g sugar",
+      "7g instant yeast",
+      "250ml warm milk",
+      "1 egg",
+      "75g butter",
+      "For filling: 100g brown sugar, 2 tbsp cinnamon, 50g butter"
+    ],
+    "steps": [
+      "Make dough with flour, sugar, yeast, milk, egg, and butter",
+      "Knead until smooth, let rise 1 hour",
+      "Roll out into rectangle",
+      "Spread with butter, sprinkle cinnamon sugar",
+      "Roll up tightly and cut into slices",
+      "Place in pan, let rise 30 minutes",
+      "Bake at 180°C for 25-30 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/UsI5U9WBMyU?si=VT9nsaHqfjXYvZQa",
+    "pairings": [3, 21, 26, 28]
+  },
+  {
+    "id": "biscotti",
+    "name": "Almond Biscotti",
+    "image": "https://th.bing.com/th/id/OIP.hHtyD_CGFNNlEJkYfyAjdAHaFQ?w=186&h=132&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Crunchy Italian cookies perfect for dipping",
+    "ingredients": [
+      "250g all-purpose flour",
+      "150g sugar",
+      "1 tsp baking powder",
+      "Pinch of salt",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "100g whole almonds"
+    ],
+    "steps": [
+      "Mix flour, sugar, baking powder, and salt",
+      "Beat eggs and vanilla, add to dry ingredients",
+      "Fold in almonds",
+      "Shape into log on baking sheet",
+      "Bake at 175°C for 30 minutes",
+      "Slice and bake again for 10 minutes per side"
+    ],
+    "video": "https://www.youtube.com/embed/0onaOjhUIjU?si=e6-2FHiYGraxBNze",
+    "pairings": [1, 4, 6, 8]
+  },
+  {
+    "id": "cheesecake_slice",
+    "name": "Cheesecake Slice",
+    "image": "https://th.bing.com/th/id/OIP.wIgXCRq9r31rJAB5wlVuBAHaE8?w=305&h=203&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Creamy New York style cheesecake",
+    "ingredients": [
+      "200g graham crackers (crushed)",
+      "100g melted butter",
+      "600g cream cheese",
+      "200g sugar",
+      "3 eggs",
+      "1 tsp vanilla extract",
+      "240ml sour cream"
+    ],
+    "steps": [
+      "Mix crushed crackers with melted butter, press into pan",
+      "Beat cream cheese and sugar until smooth",
+      "Add eggs one at a time",
+      "Mix in vanilla and sour cream",
+      "Pour over crust",
+      "Bake at 160°C for 50-60 minutes",
+      "Cool completely and refrigerate overnight"
+    ],
+    "video": "https://www.youtube.com/embed/Mfig-pIyh-g?si=8hea9Hdrhwn0oRcv",
+    "pairings": [1, 4, 9, 25]
+  },
+  {
+    "id": "chocolate_chip_cookie",
+    "name": "Chocolate Chip Cookies",
+    "image": "https://th.bing.com/th/id/OIP.6e8n0Naqmwjg-IbT1UjkewHaE6?w=186&h=123&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Classic chewy chocolate chip cookies",
+    "ingredients": [
+      "225g butter (softened)",
+      "200g brown sugar",
+      "100g white sugar",
+      "2 eggs",
+      "2 tsp vanilla extract",
+      "300g all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp salt",
+      "300g chocolate chips"
+    ],
+    "steps": [
+      "Cream butter and sugars together",
+      "Beat in eggs and vanilla",
+      "Mix flour, baking soda, and salt",
+      "Combine wet and dry ingredients",
+      "Fold in chocolate chips",
+      "Drop spoonfuls onto baking sheet",
+      "Bake at 180°C for 10-12 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/loqCY9b7aec?si=D0dZC3mJfoXcJBkT",
+    "pairings": [3, 10, 11, 12]
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "image": "https://tse3.mm.bing.net/th/id/OIP.vxPYzUWCVWv3P6xJ68bYBQHaE8?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "description": "Italian coffee-flavored dessert",
+    "ingredients": [
+      "6 egg yolks",
+      "150g sugar",
+      "500g mascarpone cheese",
+      "300ml strong espresso (cooled)",
+      "3 tbsp coffee liqueur",
+      "300g ladyfinger cookies",
+      "Cocoa powder for dusting"
+    ],
+    "steps": [
+      "Whisk egg yolks and sugar until thick",
+      "Fold in mascarpone until smooth",
+      "Mix espresso with coffee liqueur",
+      "Dip ladyfingers in coffee mixture",
+      "Layer cookies and cream mixture",
+      "Repeat layers",
+      "Dust with cocoa and refrigerate 4 hours"
+    ],
+    "video": "https://www.youtube.com/embed/87V4nizNJiE?si=9QZ7olQUsSyAFJ4u",
+    "pairings": [1, 2, 4, 6]
+  },
+  {
+    "id": "lemon_bars",
+    "name": "Lemon Bars",
+    "image": "https://th.bing.com/th/id/OIP.EYmbK3NNHHAiUdTQ-RHUSQHaE7?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Tangy lemon bars with buttery crust",
+    "ingredients": [
+      "200g all-purpose flour",
+      "50g powdered sugar",
+      "150g butter (cold)",
+      "4 eggs",
+      "300g sugar",
+      "60ml lemon juice",
+      "Zest of 2 lemons",
+      "50g flour",
+      "Powdered sugar for dusting"
+    ],
+    "steps": [
+      "Mix flour, powdered sugar, and butter for crust",
+      "Press into pan and bake at 175°C for 20 minutes",
+      "Whisk eggs, sugar, lemon juice, and zest",
+      "Add flour and mix well",
+      "Pour over baked crust",
+      "Bake for 25 minutes until set",
+      "Cool and dust with powdered sugar"
+    ],
+    "video": "https://www.youtube.com/embed/Ovg49EvVlaM?si=Ss-mu7Z8Keoy0efw",
+    "pairings": [3, 7, 15, 22]
+  },
+  {
+    "id": "macarons",
+    "name": "French Macarons",
+    "image": "https://th.bing.com/th/id/OIP.-OY3O5cmKI-r67YAE78qxgHaFS?w=264&h=189&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Delicate French almond cookies",
+    "ingredients": [
+      "200g almond flour",
+      "200g powdered sugar",
+      "150g egg whites (aged)",
+      "200g granulated sugar",
+      "50ml water",
+      "Food coloring (optional)",
+      "Buttercream or ganache for filling"
+    ],
+    "steps": [
+      "Sift almond flour and powdered sugar",
+      "Make meringue with egg whites and sugar syrup",
+      "Fold dry ingredients into meringue",
+      "Pipe circles onto baking sheet",
+      "Let rest 30 minutes until skin forms",
+      "Bake at 150°C for 12-15 minutes",
+      "Cool and sandwich with filling"
+    ],
+    "video": "https://www.youtube.com/embed/5zgfdImm_VA?si=R434w99UdZuq-5mG",
+    "pairings": [1, 2, 4, 8]
+  },
+  {
+    "id": "apple_pie",
+    "name": "Apple Pie Slice",
+    "image": "https://th.bing.com/th/id/OIP.z1x9QCaLU5PehUo8HeTgTAAAAA?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Classic American apple pie",
+    "ingredients": [
+      "2 pie crusts",
+      "6 apples (peeled and sliced)",
+      "150g sugar",
+      "2 tbsp flour",
+      "1 tsp cinnamon",
+      "1/4 tsp nutmeg",
+      "2 tbsp butter",
+      "1 egg (for wash)"
+    ],
+    "steps": [
+      "Line pie dish with bottom crust",
+      "Mix apples, sugar, flour, and spices",
+      "Fill crust with apple mixture",
+      "Dot with butter",
+      "Cover with top crust and seal edges",
+      "Brush with egg wash and cut vents",
+      "Bake at 190°C for 45-50 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/PzFo8G6YNz0?si=X1xIa0F1xmm1f2g9",
+    "pairings": [3, 10, 22, 26]
+  },
+  {
+    "id": "donuts",
+    "name": "Glazed Donuts",
+    "image": "data:image/webp;base64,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",
+    "description": "Fluffy homemade glazed donuts",
+    "ingredients": [
+      "500g all-purpose flour",
+      "100g sugar",
+      "7g instant yeast",
+      "250ml warm milk",
+      "2 eggs",
+      "60g butter (melted)",
+      "Oil for frying",
+      "For glaze: 200g powdered sugar, 3 tbsp milk, 1 tsp vanilla"
+    ],
+    "steps": [
+      "Mix flour, sugar, yeast, milk, eggs, and butter",
+      "Knead until smooth, let rise 1 hour",
+      "Roll out and cut donut shapes",
+      "Let rise 30 minutes",
+      "Fry in oil at 180°C until golden",
+      "Mix glaze ingredients",
+      "Dip warm donuts in glaze"
+    ],
+    "video": "https://www.youtube.com/embed/aFaQ2cxYxbM?si=lLrdOvBjqodrwpjs",
+    "pairings": [3, 10, 11, 21]
+  },
+  {
+    "id": "peanut_butter_cookies",
+    "name": "Peanut Butter Cookies",
+    "image": "https://th.bing.com/th/id/OIP.dsLFoCPAiurw5_e2e3TbWwHaFA?w=186&h=126&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Classic peanut butter cookies with fork marks",
+    "ingredients": [
+      "250g peanut butter",
+      "200g sugar",
+      "1 egg",
+      "1 tsp vanilla extract",
+      "1/2 tsp baking soda",
+      "Pinch of salt"
+    ],
+    "steps": [
+      "Mix all ingredients until combined",
+      "Roll into balls",
+      "Place on baking sheet",
+      "Press with fork in crisscross pattern",
+      "Bake at 175°C for 10-12 minutes",
+      "Cool on wire rack"
+    ],
+    "video": "https://www.youtube.com/embed/5wemXknCUFA?si=GKZ8Uvo-1hOLDO7d",
+    "pairings": [3, 10, 11, 12]
+  },
+  {
+    "id": "carrot_cake",
+    "name": "Carrot Cake",
+    "image": "https://th.bing.com/th/id/OIP.ueoCN7NYkIUFQ0VAYYdnkwHaFc?w=186&h=137&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Moist carrot cake with cream cheese frosting",
+    "ingredients": [
+      "300g all-purpose flour",
+      "2 tsp baking powder",
+      "1 tsp baking soda",
+      "2 tsp cinnamon",
+      "4 eggs",
+      "300g sugar",
+      "250ml oil",
+      "400g grated carrots",
+      "100g walnuts (chopped)",
+      "For frosting: 250g cream cheese, 100g butter, 300g powdered sugar"
+    ],
+    "steps": [
+      "Mix flour, baking powder, soda, and cinnamon",
+      "Beat eggs, sugar, and oil",
+      "Combine wet and dry ingredients",
+      "Fold in carrots and walnuts",
+      "Pour into pan and bake at 175°C for 40-45 minutes",
+      "Cool completely",
+      "Beat frosting ingredients and spread on cake"
+    ],
+    "video": "https://www.youtube.com/embed/zRNcE-2beRA?si=Kkq6AU9StZQLUWf7",
+    "pairings": [3, 7, 22, 28]
+  },
+  {
+    "id": "oatmeal_cookies",
+    "name": "Oatmeal Raisin Cookies",
+    "image": "https://th.bing.com/th/id/OIP.3O6kVuWFXr-FN4ZMBs7U2AHaE7?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Chewy oatmeal cookies with raisins",
+    "ingredients": [
+      "150g butter (softened)",
+      "150g brown sugar",
+      "100g white sugar",
+      "2 eggs",
+      "1 tsp vanilla extract",
+      "200g all-purpose flour",
+      "1 tsp baking soda",
+      "1 tsp cinnamon",
+      "300g rolled oats",
+      "150g raisins"
+    ],
+    "steps": [
+      "Cream butter and sugars",
+      "Beat in eggs and vanilla",
+      "Mix flour, baking soda, and cinnamon",
+      "Combine wet and dry ingredients",
+      "Stir in oats and raisins",
+      "Drop spoonfuls onto baking sheet",
+      "Bake at 175°C for 12-15 minutes"
+    ],
+    "video": "https://www.youtube.com/embed/kSvexYR2w6E?si=g74D8ZKJT9LND0r4",
+    "pairings": [3, 10, 15, 22]
+  },
+  {
+    "id": "red_velvet_cupcakes",
+    "name": "Red Velvet Cupcakes",
+    "image": "https://th.bing.com/th/id/OIP.hAgMPoQJELsxQ38S4Xs5JwHaE5?w=186&h=123&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Velvety red cupcakes with cream cheese frosting",
+    "ingredients": [
+      "250g all-purpose flour",
+      "200g sugar",
+      "20g cocoa powder",
+      "1 tsp baking soda",
+      "1/2 tsp salt",
+      "240ml buttermilk",
+      "120ml oil",
+      "2 eggs",
+      "2 tbsp red food coloring",
+      "1 tsp vanilla",
+      "For frosting: 250g cream cheese, 100g butter, 300g powdered sugar"
+    ],
+    "steps": [
+      "Mix flour, sugar, cocoa, baking soda, and salt",
+      "Whisk buttermilk, oil, eggs, food coloring, and vanilla",
+      "Combine wet and dry ingredients",
+      "Fill cupcake liners 2/3 full",
+      "Bake at 175°C for 18-20 minutes",
+      "Cool completely",
+      "Beat frosting ingredients and pipe on cupcakes"
+    ],
+    "video": "https://www.youtube.com/embed/d-LYPPl8VLk?si=4NoPqHmJeRvurmEi",
+    "pairings": [3, 5, 21, 26]
+  },
+  {
+    "id": "eclairs",
+    "name": "Chocolate Eclairs",
+    "image": "https://th.bing.com/th/id/OIP.f0w4pE9TwqwnSEEbLGjXQAHaE8?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "French pastry filled with cream and topped with chocolate",
+    "ingredients": [
+      "125ml water",
+      "125ml milk",
+      "100g butter",
+      "150g flour",
+      "4 eggs",
+      "For filling: 500ml heavy cream, 50g sugar, 1 tsp vanilla",
+      "For topping: 200g dark chocolate, 50ml cream"
+    ],
+    "steps": [
+      "Boil water, milk, and butter",
+      "Add flour and stir until dough forms",
+      "Beat in eggs one at a time",
+      "Pipe long shapes onto baking sheet",
+      "Bake at 200°C for 30 minutes",
+      "Cool, fill with whipped cream",
+      "Top with melted chocolate ganache"
+    ],
+    "video": "https://www.youtube.com/embed/rnFcC6LQJDs?si=GzGBiquAzZ3-a1L7",
+    "pairings": [1, 2, 4, 5]
+  },
+  {
+    "id": "baklava",
+    "name": "Baklava",
+    "image": "https://th.bing.com/th/id/OIP.USb085NT0p5ENKGlToC2uwHaFZ?w=280&h=204&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "description": "Sweet Middle Eastern pastry with nuts and honey",
+    "ingredients": [
+      "400g phyllo dough",
+      "300g mixed nuts (walnuts, pistachios)",
+      "200g butter (melted)",
+      "1 tsp cinnamon",
+      "For syrup: 300g sugar, 250ml water, 150g honey, 1 tsp lemon juice"
+    ],
+    "steps": [
+      "Layer phyllo sheets, brushing each with butter",
+      "Sprinkle nut mixture between layers",
+      "Cut into diamond shapes",
+      "Bake at 175°C for 45-50 minutes until golden",
+      "Make syrup by boiling sugar, water, honey, and lemon",
+      "Pour hot syrup over cooled baklava",
+      "Let soak for several hours"
+    ],
+    "video": "https://www.youtube.com/embed/VI7Bj1_P99Q?si=NYC7FfJgwG1Mgwoe",
+    "pairings": [1, 6, 8, 14]
+  }
+]

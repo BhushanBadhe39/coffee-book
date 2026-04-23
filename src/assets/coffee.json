@@ -1,0 +1,988 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Espresso",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Rich and bold espresso shot",
+    "image": "https://tse4.mm.bing.net/th/id/OIP.zv07lmjM8Mon4HTv1nGsFgHaE8?cb=ucfimg2ucfimg=1&rs=1&pid=ImgDetMain&o=7&rm=3",
+    "ingredients": [
+      "18-20g finely ground coffee",
+      "30ml hot water (90-96°C)"
+    ],
+    "instructions": [
+      "Preheat your espresso machine and portafilter",
+      "Grind coffee beans to a fine consistency",
+      "Distribute grounds evenly in portafilter and tamp firmly",
+      "Lock portafilter into machine",
+      "Extract for 25-30 seconds to yield 30ml"
+    ],
+    "tips": "Use freshly roasted beans within 2-4 weeks of roast date for best flavor",
+    "video": "https://www.youtube.com/embed/A-7rKUlb5PU?si=JzW09JyqABiu6HWn",
+    "pairings": ["butter_cookie", "biscotti", "tiramisu", "macarons", "eclairs", "baklava"]
+  },
+  {
+    "id": 2,
+    "name": "Cappuccino",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "8 min",
+    "servings": 1,
+    "description": "Perfect balance of espresso, steamed milk, and foam",
+    "image": "https://th.bing.com/th/id/OIP.1hTKqoyOQVYiYUA_bT4CNgHaE7?w=291&h=194&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "1 shot espresso (30ml)",
+      "120ml whole milk",
+      "Cocoa powder for dusting (optional)"
+    ],
+    "instructions": [
+      "Pull a shot of espresso into a cappuccino cup",
+      "Steam milk to 60-65°C creating microfoam",
+      "Pour steamed milk over espresso in circular motion",
+      "Spoon remaining foam on top",
+      "Dust with cocoa powder if desired"
+    ],
+    "tips": "The ideal ratio is 1/3 espresso, 1/3 steamed milk, 1/3 foam",
+    "video": "https://www.youtube.com/embed/3zBcpK52ZSM?si=jiMXfSChTphmcFQF",
+    "pairings": ["butter_cookie", "croissant", "tiramisu", "macarons", "eclairs"]
+  },
+  {
+    "id": 3,
+    "name": "Latte",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "7 min",
+    "servings": 1,
+    "description": "Smooth and creamy espresso with steamed milk",
+    "image": "https://th.bing.com/th/id/OIP.cQYK3Iza-CP0kFA2UsjIWQHaE8?w=282&h=188&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "1-2 shots espresso (30-60ml)",
+      "240ml whole milk",
+      "Sugar or sweetener (optional)"
+    ],
+    "instructions": [
+      "Pull espresso shots into a large cup",
+      "Steam milk to create smooth microfoam",
+      "Pour steamed milk over espresso",
+      "Create latte art if desired",
+      "Add sweetener to taste"
+    ],
+    "tips": "Pour milk from a height for better mixing, then closer for latte art",
+    "video": "https://www.youtube.com/embed/0PN0MwTcbxI?si=5fzc50ElPmHTwSwc",
+    "pairings": ["banana_muffin", "blueberry_scone", "cinnamon_roll", "chocolate_chip_cookie", "lemon_bars", "donuts", "peanut_butter_cookies", "carrot_cake", "oatmeal_cookies", "red_velvet_cupcakes"]
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Espresso diluted with hot water",
+    "image": "https://th.bing.com/th/id/OIP.lNWsvef1uK9i7Ofa2jp1ZgHaE8?w=302&h=201&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots espresso (60ml)",
+      "180ml hot water"
+    ],
+    "instructions": [
+      "Heat water to 85-90°C",
+      "Pull double espresso shot",
+      "Add hot water to espresso",
+      "Stir gently"
+    ],
+    "tips": "Add water to espresso (not espresso to water) to preserve crema",
+    "video": "https://www.youtube.com/embed/5aDqNwMVEyc?si=Ypfv02hOhBke2vHz",
+    "pairings": ["butter_cookie", "croissant", "biscotti", "cheesecake_slice", "macarons", "eclairs"]
+  },
+  {
+    "id": 5,
+    "name": "Mocha",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "10 min",
+    "servings": 1,
+    "description": "Chocolate and espresso harmony",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "1-2 shots espresso",
+      "30ml chocolate syrup",
+      "240ml steamed milk",
+      "Whipped cream",
+      "Chocolate shavings"
+    ],
+    "instructions": [
+      "Add chocolate syrup to cup",
+      "Pull espresso shots over chocolate",
+      "Stir to combine",
+      "Add steamed milk",
+      "Top with whipped cream and chocolate shavings"
+    ],
+    "tips": "Use quality dark chocolate syrup for richer flavor",
+    "video": "https://www.youtube.com/embed/g86JjlpegIM?si=OvOoyi9kzLJQzlap",
+    "pairings": ["chocolate_brownie", "banana_muffin", "eclairs", "red_velvet_cupcakes"]
+  },
+  {
+    "id": 6,
+    "name": "Macchiato",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Espresso marked with a dollop of foam",
+    "image": "https://th.bing.com/th/id/OIP.rT-yA6yxqzXTgH-5F2lyTAHaE8?w=273&h=182&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "1 shot espresso",
+      "1-2 tablespoons steamed milk foam"
+    ],
+    "instructions": [
+      "Pull espresso shot into small cup",
+      "Steam small amount of milk",
+      "Spoon foam onto center of espresso",
+      "Serve immediately"
+    ],
+    "tips": "Traditional macchiato is much smaller than chain coffee shop versions",
+    "video": "https://www.youtube.com/embed/RmyoF3ag0o4?si=L3zAhubbZy65WFh2",
+    "pairings": ["biscotti", "chocolate_brownie", "baklava"]
+  },
+  {
+    "id": 7,
+    "name": "Flat White",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "7 min",
+    "servings": 1,
+    "description": "Velvety microfoam with strong espresso",
+    "image": "https://th.bing.com/th/id/OIP.VLYvOPlMPuzAsoyJX7Z96QHaE8?w=264&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots ristretto espresso",
+      "150ml whole milk"
+    ],
+    "instructions": [
+      "Pull ristretto shots (shorter extraction)",
+      "Steam milk to create velvety microfoam",
+      "Pour milk in circular motion",
+      "Create thin layer of foam on top"
+    ],
+    "tips": "Microfoam should be silky smooth with no large bubbles",
+    "video": "https://www.youtube.com/embed/-50tS3d2Yao?si=bWUEVdGYR7q_iaAw",
+    "pairings": ["blueberry_scone", "croissant", "lemon_bars", "carrot_cake"]
+  },
+  {
+    "id": 8,
+    "name": "Cortado",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Equal parts espresso and steamed milk",
+    "image": "https://th.bing.com/th/id/OIP.L-v-9vYNPISzAq6dh3TkHQHaE8?w=274&h=183&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "1 shot espresso (30ml)",
+      "30ml steamed milk"
+    ],
+    "instructions": [
+      "Pull espresso shot into small glass",
+      "Steam milk with minimal foam",
+      "Pour steamed milk over espresso",
+      "Serve in glass to show layers"
+    ],
+    "tips": "The milk should cut the acidity of the espresso without overpowering it",
+    "video": "https://www.youtube.com/embed/qkxKUQPacAs?si=OxtX5zaEWexhgHBt",
+    "pairings": ["biscotti", "baklava"]
+  },
+  {
+    "id": 9,
+    "name": "Affogato",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Espresso poured over vanilla ice cream",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "1 shot hot espresso",
+      "1 scoop vanilla ice cream",
+      "Amaretto (optional)"
+    ],
+    "instructions": [
+      "Place ice cream in serving glass",
+      "Pull fresh espresso shot",
+      "Pour hot espresso over ice cream",
+      "Add amaretto if desired",
+      "Serve immediately with spoon"
+    ],
+    "tips": "Use quality vanilla ice cream for best results",
+    "video": "https://www.youtube.com/embed/3HSBde1nzwI?si=p3lOYlfVMuK5FCGo",
+    "pairings": ["cheesecake_slice", "apple_pie"]
+  },
+  {
+    "id": 10,
+    "name": "Cold Brew",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "12-24 hours",
+    "servings": 8,
+    "description": "Smooth, low-acid cold coffee concentrate",
+    "image": "https://th.bing.com/th/id/OIP.Kg9at2u9qPccN8h9VOlG3wHaEO?w=186&h=106&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "200g coarsely ground coffee",
+      "1 liter cold water"
+    ],
+    "instructions": [
+      "Combine coffee and water in large container",
+      "Stir to ensure all grounds are wet",
+      "Cover and refrigerate for 12-24 hours",
+      "Strain through fine mesh or coffee filter",
+      "Dilute concentrate with water or milk to taste"
+    ],
+    "tips": "Store concentrate in fridge for up to 2 weeks",
+    "video": "https://www.youtube.com/embed/v_qHWgmsPrw?si=s2S3mr6ARBkgcQ7d",
+    "pairings": ["banana_muffin", "chocolate_chip_cookie", "apple_pie", "donuts", "peanut_butter_cookies", "oatmeal_cookies"]
+  },
+  {
+    "id": 11,
+    "name": "Iced Latte",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Refreshing cold espresso with milk",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml cold milk",
+      "Ice cubes",
+      "Simple syrup (optional)"
+    ],
+    "instructions": [
+      "Fill glass with ice",
+      "Pull espresso shots",
+      "Pour espresso over ice",
+      "Add cold milk",
+      "Sweeten to taste and stir"
+    ],
+    "tips": "Let espresso cool slightly before pouring over ice to prevent dilution",
+    "video": "https://www.youtube.com/embed/2W-D2D9Ivl8?si=iQ1p6sXW6br70_z_",
+    "pairings": ["banana_muffin", "chocolate_chip_cookie", "donuts", "peanut_butter_cookies"]
+  },
+  {
+    "id": 12,
+    "name": "Frappuccino",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Blended iced coffee drink",
+    "image": "https://th.bing.com/th/id/OIP.t0Hx32B6TH6tjKeGbfd12AHaGZ?w=186&h=161&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "120ml strong brewed coffee (cooled)",
+      "120ml milk",
+      "2 tablespoons sugar",
+      "1 cup ice",
+      "Whipped cream"
+    ],
+    "instructions": [
+      "Add coffee, milk, sugar, and ice to blender",
+      "Blend until smooth and frothy",
+      "Pour into tall glass",
+      "Top with whipped cream",
+      "Add flavored syrup if desired"
+    ],
+    "tips": "Use frozen coffee cubes instead of ice for stronger flavor",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["chocolate_brownie", "chocolate_chip_cookie", "peanut_butter_cookies"]
+  },
+  {
+    "id": 13,
+    "name": "Vietnamese Coffee",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "10 min",
+    "servings": 1,
+    "description": "Strong coffee with sweetened condensed milk",
+    "image": "https://th.bing.com/th/id/OIP.OEJmniyzcDirqfBJhRR6VAHaE8?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "3 tablespoons coarsely ground dark roast coffee",
+      "2-3 tablespoons sweetened condensed milk",
+      "180ml hot water",
+      "Ice (for iced version)"
+    ],
+    "instructions": [
+      "Add condensed milk to glass",
+      "Place Vietnamese coffee filter (phin) on top",
+      "Add coffee grounds and press gently",
+      "Pour hot water over grounds",
+      "Let drip slowly (3-5 minutes)",
+      "Stir and add ice if desired"
+    ],
+    "tips": "Use Trung Nguyen or Cafe Du Monde coffee for authentic flavor",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 14,
+    "name": "Turkish Coffee",
+    "type": "specialty",
+    "difficulty": "medium",
+    "prepTime": "10 min",
+    "servings": 2,
+    "description": "Traditional unfiltered coffee",
+    "image": "/images/jakub-dziubak-XtUd5SiX464-unsplash.jpg",
+    "ingredients": [
+      "2 tablespoons very finely ground coffee",
+      "2 small cups cold water",
+      "Sugar to taste",
+      "Cardamom (optional)"
+    ],
+    "instructions": [
+      "Add water and sugar to cezve (Turkish coffee pot)",
+      "Stir in coffee grounds",
+      "Heat slowly over low heat",
+      "Remove from heat when foam rises",
+      "Return to heat and repeat 2-3 times",
+      "Pour into small cups, grounds and all"
+    ],
+    "tips": "Never stir after it starts heating, and let grounds settle before drinking",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["baklava"]
+  },
+  {
+    "id": 15,
+    "name": "French Press",
+    "type": "hot",
+    "difficulty": "easy",
+    "prepTime": "8 min",
+    "servings": 4,
+    "description": "Full-bodied immersion brew",
+    "image": "https://th.bing.com/th/id/OIP.NgjUEeXhhV8ZPUB_Gfa_IgHaGL?w=253&h=187&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "60g coarsely ground coffee",
+      "900ml hot water (93-96°C)"
+    ],
+    "instructions": [
+      "Preheat French press with hot water",
+      "Add coffee grounds",
+      "Pour hot water over grounds",
+      "Stir gently",
+      "Place lid on and steep for 4 minutes",
+      "Press plunger down slowly",
+      "Serve immediately"
+    ],
+    "tips": "Pour all coffee out after pressing to prevent over-extraction",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["blueberry_scone", "croissant", "lemon_bars", "oatmeal_cookies"]
+  },
+  {
+    "id": 16,
+    "name": "Pour Over",
+    "type": "hot",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Clean and bright manual brew",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "20g medium-fine ground coffee",
+      "300ml hot water (93-96°C)"
+    ],
+    "instructions": [
+      "Place filter in dripper and rinse with hot water",
+      "Add coffee grounds and create small well in center",
+      "Pour 40ml water to bloom for 30 seconds",
+      "Pour remaining water in slow circular motion",
+      "Total brew time should be 2.5-3 minutes",
+      "Enjoy immediately"
+    ],
+    "tips": "Maintain consistent pour rate for even extraction",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 17,
+    "name": "AeroPress",
+    "type": "hot",
+    "difficulty": "easy",
+    "prepTime": "3 min",
+    "servings": 1,
+    "description": "Versatile and quick brewing method",
+    "image": "/images/julia-florczak-Y6O6PHJRQms-unsplash.jpg",
+    "ingredients": [
+      "17g medium-fine ground coffee",
+      "250ml hot water (85-92°C)"
+    ],
+    "instructions": [
+      "Insert filter and rinse with hot water",
+      "Add coffee to chamber",
+      "Pour water and stir for 10 seconds",
+      "Insert plunger and wait 1 minute",
+      "Press slowly for 30 seconds",
+      "Dilute with water if desired"
+    ],
+    "tips": "Experiment with inverted method for different flavor profile",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 18,
+    "name": "Moka Pot",
+    "type": "hot",
+    "difficulty": "medium",
+    "prepTime": "10 min",
+    "servings": 3,
+    "description": "Stovetop espresso-style coffee",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "20g finely ground coffee",
+      "Water to fill bottom chamber"
+    ],
+    "instructions": [
+      "Fill bottom chamber with water to valve level",
+      "Add coffee to filter basket without tamping",
+      "Assemble pot and place on medium heat",
+      "Leave lid open to watch",
+      "Remove from heat when coffee starts sputtering",
+      "Serve immediately"
+    ],
+    "tips": "Use pre-boiled water in bottom chamber for better flavor",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 19,
+    "name": "Nitro Cold Brew",
+    "type": "cold",
+    "difficulty": "hard",
+    "prepTime": "12 hours + infusion",
+    "servings": 4,
+    "description": "Creamy cold brew infused with nitrogen",
+    "image": "/images/krzhck-zvfOm5L7Zac-unsplash.jpg",
+    "ingredients": [
+      "Cold brew concentrate",
+      "Nitrogen gas (requires special equipment)"
+    ],
+    "instructions": [
+      "Prepare cold brew concentrate",
+      "Chill thoroughly",
+      "Pour into nitro coffee maker or keg",
+      "Infuse with nitrogen gas",
+      "Serve on tap into glass",
+      "Enjoy the cascading effect"
+    ],
+    "tips": "Nitro adds creamy texture without dairy",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 20,
+    "name": "Irish Coffee",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Coffee cocktail with whiskey and cream",
+    "image": "data:image/webp;base64,UklGRsAPAABXRUJQVlA4ILQPAACwWwCdASrxAKEAPp1Gnkulo7AnpTG70gATiWdttoCyAIoRnWPJZFTeUCw1WQz+Dj5P0O/2ANfOHWTHIU5qebad5F9KHv4Ga6CDgILtY4A842eHWcdgb4OKta3z0dT1xaPbyP6D/ID9RSkrpkz9rZUayb1Uv95qiNUtQabUl1mqDZFdDOqo662nadzmoWioFgf5ZwBKJ5heW7tRwNyjFHee4cUYXGHDkJZdHwFvkLSqArMf+4dT6+6MM0LCqxpJfpDXpUhTEeUqVq/3kslaxI/irur8kEgS9aHrkspHQvUUOIQpcSFGQXdpSS1s5Ck3xU6BydQVi5A8V9l+81KhLCvZ0vfb/RJiIAuXIdwMd+6a3oLxtPG4CGgifnhH4X4ma9MPfBXPchev0xO3bW9AJyxmRPsY4liQNlSzTeI1gaw5tvNaWsw/TiHs0bBNdAzKUbf4GZ7UVRf/+Z+x2cdFe4bUyH6U2lbHwxJJ4CZ1Rpsse/ATUedF79WdJZG84vjrS8ledkjXkQaiKQMtto/0/wZ9BS2NCx17xlARteYw1CJcDtZ30cHscgEQWJg3cywpPvKnAXPNw2FbCp5LB/KyFzmqe6PWDl+8NI6/Z+PIQfHKH1Dgsc3fJHVNU3JXRlQAedMlixbZGCHzJQ2mIirrLnXe8U79B3+0eORwdHHuQvL0md/UvFrGk3Tr0vPFNiIk1NImdMp0BKGrc2BVtn5UdT9P1Ks2CJSq/bY/5H5T6Iq5+vAvQEBQzJtg/mmTZSH9goLu94nzKo/dnas1m4Sf9Fu2oNIa5U0MKnAYTwwnsctCISaxMWqtfHeCa87WaHC9cwFL6EGScU9DCzKMjdqVggvqUe0vByQQhAYxO5uFTR3b+S5CbInXGDv6ydX7gJX7kQitFJmvFfBBmvkvLHnqUsYc9ojt8TJF+TUbfB0AmI3NxMjvEuUUsekluxICv1ECOmT+3ZDwvWViKDQyxeCiC1FqC4dX9WyYAP75udwtBw7u5EQo8m+PHqB768ubUYBnYL89fDhiLMZF/gDnOtKVOzZaYfc2cBlOkuo2ZMVEVNZtwbUiDQwXx/HAgnFS8mMBYRhUN4T75RqHtKOc+hKsCHj9Iu4i/OydycpIgQKZWGPDxkPrKdn8A2a5YoqjCH71n+2aQFkgwEyFwj5+pY9o7PyxvSMhZtBGvNL0ZfN1d08zxcokRo1ga0C46voTD9KtUfQCl/fUdt/l+1GNKrrjnITH0JWYH59XWr+1/hS+cxoxn5u+Tw6hRhg0Skncj4AEFAyaQeVfy3tMhUjHbCuXo+fc/pZCp7+LCiUNyl1099iSkZy3blKg66u5vAIT5uiSdbeZqn5LF3SgjpYETCmvpYcLphExb0rCEWbmKHB97rGO+J1aD3D/89i+n+60QTKVleOg7SAsqRYrdFbugBeeqUjoauAL7gizR/VE3JgF7+RE5o5Fomj3R+rQnTBpv+XIL+1LpB1u7Yz/4s3yGpKb1N/KyaNCK7Lzg3ApPOuwDUuedAxJZXlj/g3lSeQSCwui205dGhLWst7omPzo5EZrkN6e1xJ15lWVBp3dMtkTiFkTSaZKJaOeKnv5SkFFS0KNah/2U7B+213yIcDIPapuVcc4gXW0Wf9fyzcv2KtihKhWpiU/7CmpzXXu1gpaWJtSZAG3wNhwjrnC7SQAFr6gT5AXP9pyeT90lSi03XGjYs7ipcIj2tgQE7MkSOuM4MstkTtKhD7s6h/yMdGyjqvkNi0uhNM6nIntNlLmIKPxizWu6IAKe6OzoOWziKajQfgkH3Y6WhY4nl+ESzT6uNUsEXxL4qdY+WTyuSkryck5WwA1mD0aTzz5qPsMsEJqZBjCni+Rs46/l4+hUgiIUjCRHySRph7ZFmqyqWSubvBCPdc50HR04eVFN9AXfwVd2I2iJ3SBf4vzd/Ockvu9MXEdu0DLgRgfsHSOcYV14Ps4+ypqIrGM1A6lxEG0I7eQOB5Eb5qGhCm2q0Zy72+pbCAk8lY4sIYScHgB7tocMbicyqTYNfGDfcV1DOQ3g1FJ3O+BgA/10NflLhc9ij9X3byBVJBOizmD7L91KNBNthTbvhwgNSOhl4R58szMeu5hjN28q/eIUY9iOkQH9Tbu15XesjcyiXm8xnjhgpfpi7Mb+iP6ogaDqnXV91OQL7DQiZ/PvzFeesdmnWyf64AWvCO+8fyZK98xtiWw0FtUHTHo/GAD+z7S/+1AA+eFrb/ZAGQcZ6JsJ9H7VJg4dLlvJHjevqKscA9swSrrQZCIE1SB+Wgh54GZs1ppWy+ZmGvu3+NHzmSeWS3AfCfPAS0hEv+ejLYF0nS0LGQAwKA1aCAPrk67irwDHd5z5jKJmMKfMkIFRPN+7JRqpPWNIctmXNcqAi4dVVNZGcWedNujHDFD+jQbInoGWfEK+PpK39pLjni8D7x+dINvV/B5dbhHCEH32uxPz1n2sDbeZf6SOxosS7l9RB1/HRIgud137nAhd3YxZopFrmrYHMij+P+hO6DlMo1yBkacatspgMyuIpnHwW0Z1Svr7YEvSxGBUx9DuXehXCFenHWpXAm2239VNt1WtOkbYQqKV/Fz1VFdcI8jJK8+jJd77rpv2CbmPTXdW2Iz4pZ8rkp40IwwO56Kx3xf3rvwzDT4V9J8dre808KxLu/qQsvWDY/avvuEVZoZpSYrVaIg2ghaYa0dZ6lzHuUS5HBCO3ghJQcRGYulKhR3bAZiOYQEClR0XSP1rhdFEVQu3qmxJbQvx9oOQccEKu7IQX1Nj5i0pjsDS15MU7mJDTY0b45u4H0pT5Zhve/eReWp7pwQQT6+BCOSK7oVK9V8YNCDBMvudNpewmPg8wSTSxewfXFUZC63231HZ0WYnquTcX956xei2YZOApK8tKFhEeeed5L4TEfK/JBIWnoe2jo3/1PEvPfhdwhpooqIbFDp6YdR0lGmz9QYjfemZGWT6aVHxjHOljoF3oxoY/amx1ITWaPQzbhjws4OfXbiC34+3yO39zJZohG0w6QBA1bKSEPMtbI0VOx6liW5yV6tHFQM/zyvi8o/yNBCaXq+x65m8kry8Lym+dbJNSA8XGjUSBmQWsXgusQTDsh+ci8vboNwGsSVmM3LAUB2IihWK2JBaR6MvPHB/0bsCI6kr6lYql5Yz+9+rz7YhC3QOz3WMwaz1x9Zk88HDfTxYAj8KzXVghkc1pE8hEB7HRXC0YhKtTaGxcIPX1t1ajmAhNrDh2Pj2qlxQ4YUpt35Z9p4/fMxtUMbHBegvGcg9zAEijGThmkSO+RcTPWPrC95hxASzhqxvyxq1N/tq+NvlMdp5EUeYkcRKnL7zdmzI9+Vj2BWH8cXPWmL5d53f5Qp7u3eBV7tTR4DKHTWv7Y99ZjpCo0sXryOOkYnqDzfxX9PBrxmTycZtgIatxzAbjgck0FSvhnH9HFzNNfuEoB+S5ZQalAXWnFiiTrY76K5gH8fQIPvmMQvVg/5A1pvxwMjDj0De9xLwSSLnf+onbWbwVdPV4+rUvYIIEWnMqk2FTqTw4bjdUtCP11KPDk61lEOy5pFux5ltcNtg4V3002LmLw1Ln3T6YEkpMf9fq+ZIev06Lja7RrIs46YfatIpOFfih9fvLl19oPPkxF+QDhybkE1ma7zLQBD8glBr0Pw9S+sisnI17o1n32VefjyCAMvYMHOIiuw4RhB9m0wvLXkT+7hwBTTlmeBOYKhiK48gceE7ncUl3pSHmYHqbNqFzDPxpMaf4Vra8aXTH5z3pR9LOhwROE/47g6JWY0mlhrrbIi3eZuXirnwTGHFp0XcSDFGsq4f98zWyca1l3HGMbt1UxzBFAMr0EQ6ya8NEDljCtavsEIC+jlxSYw22fDlLqZnZAaAQ5gy21TbYjvnZ9kiq2fHGXAYTJpHeO7ILjIag8ltASIwNLIMNdZ5xy0yizOOA4sso4GEtaxrernNHzYO1ynHaLeE0Ytvwgq9BDBAT8m+NLRGICeg9jFqcJDwzjOjPyfev8OXz2913PDrIuwhBhQEgT9BHfEwa9pjg0qKT4RJsrL18yL+Aovsxunv3aBBPA0+5ZcAyadQG2ylDWgKnImWfL0QC81o4D/C5V+rIIkTudP/W4uRmjvyxyDDS3e8YTZN6KhWUzdAN+1MNhpTxoSrfwaxiz0duy5hy+VGLxR2wzeCHle2QThKO2XkCY4I04RlmODfD2pIddWIHkFgCbVaEETeau0mut/1mgJiFHgMuH27beWPN58v2y1dQcRtgF1CJeuoexXRr2kt4Ha3s2kGr4GTw2cPO5SdNLo75PwISljozk0lF+OYhBFHTZ2bOWnuGhY8ZY+nzDtOZPamaeOrK3R/CMZPu+3Uqb9+18NKP4Rl3RhNo2KWpRytEkaFRqdxy4bXQjz0A7bf6enKy3jlqspnvzcuLQ3A2NQV6Ee1IZIIQCsLD8ZfFtVcNI8hE8NeaCzTtJomC15QSXgVFIqXQy33/OCaWalKN3Gi5VUnu8O1N4Yvk240Qd4Zuhc34m4FL9uzB/3+ojRxqf91Gfi0Mu0jp2zGRtu7vuF78sdYajdGBkoNEzXJZFrF8gCRdSPvNSyJC6627gsoc/ZSPhPms87m9Ani1gvdR8UrlZMYIiLKK3YgxkiljTifaft1RmxzRrIZk4zgVBqHAzCOhiWCNFznyjSEqVp/H1epGpxrekhyI5SPtC93wjG5xZg/AfYWX5IQoOlIKLPIlMr1D+yEIGuJS4wXZoUDIROWdQqbaklCXqR53PN46tLTDn6BX2rMnjbhsxqKLpgN7+nyGYSqz17Nr3FuM9+aQj6lEmNt3n7J9uFGZwsZUvX6R0tjD2vifa2QxWTysda/h++rgsUoBXedScvW8TpBUtYpWxBHpKLhM0JlOHZfzspwMMFm3UvSPr+iPTNGYDsVxMazm11XAHQ+Kjgv3O+6k/DuOy4F2alPNd3Y+smUKQ5bvgkHj9nmQEQEGsfZmRIhxjX72dnlWKCnMGdmaSTvLcgOLz0ue1D7AJ9tueFnQ+ixtqGgTrGRoiZLq56IozrtRzhBb5Hc+9COfqa9AMVtIOgt7m/mjwz2KPf1VeviCq6VcQNao7lKQiHS0NYwM2QLSjFpEWhlvBlMCGzYvEkLFMULoIQMQJDCa5FQP5ZyAJoU/yloGDxKqTJagL6yaj4swyRYIgVBSi6P6QSuglbnD7oImy/qjWvtCR6qFE+5pgKAEeqi+2OiJ1839GEhiqEpvitOzETcdXcMlsS6Z8WV4pDkpYcwe8ZsC5d4PrrfLCIXrgH4VzycSFzMBfBX4sNxC3PIdoR+fhI0I1ZFx0YL4gGYBEHEDWDDxvBf1HS9S36ICg6vlISHAgE456AAAA=",
+    "ingredients": [
+      "180ml hot strong coffee",
+      "45ml Irish whiskey",
+      "2 teaspoons brown sugar",
+      "Heavy cream (lightly whipped)"
+    ],
+    "instructions": [
+      "Preheat glass with hot water",
+      "Add sugar and whiskey to glass",
+      "Pour in hot coffee and stir",
+      "Float cream on top by pouring over back of spoon",
+      "Do not stir after adding cream"
+    ],
+    "tips": "Cream should be lightly whipped to float properly",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["chocolate_brownie", "red_velvet_cupcakes"]
+  },
+  {
+    "id": 21,
+    "name": "Caramel Macchiato",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "8 min",
+    "servings": 1,
+    "description": "Vanilla-flavored latte with caramel drizzle",
+    "image": "/images/merlene-goulet-ISFopTz7sBo-unsplash.jpg",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml steamed milk",
+      "2 tablespoons vanilla syrup",
+      "Caramel sauce"
+    ],
+    "instructions": [
+      "Add vanilla syrup to cup",
+      "Pour steamed milk over syrup",
+      "Pull espresso shots on top",
+      "Drizzle caramel sauce over foam",
+      "Serve without stirring"
+    ],
+    "tips": "The layered look is part of the appeal",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["cinnamon_roll", "donuts", "red_velvet_cupcakes"]
+  },
+  {
+    "id": 22,
+    "name": "Café au Lait",
+    "type": "hot",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "French-style coffee with hot milk",
+    "image": "https://th.bing.com/th/id/OIP.gZqfA3lseChBtdXIhCCI-AHaE8?w=282&h=188&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "120ml strong brewed coffee",
+      "120ml hot milk"
+    ],
+    "instructions": [
+      "Brew strong coffee",
+      "Heat milk until steaming (not boiling)",
+      "Pour coffee and milk simultaneously into cup",
+      "Add sugar if desired"
+    ],
+    "tips": "Use a French press for authentic café au lait",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["croissant", "blueberry_scone", "lemon_bars", "apple_pie", "carrot_cake", "oatmeal_cookies"]
+  },
+  {
+    "id": 23,
+    "name": "Red Eye",
+    "type": "hot",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Drip coffee with espresso shot",
+    "image": "/images/mike-kenneally-tNALoIZhqVM-unsplash.jpg",
+    "ingredients": [
+      "240ml brewed coffee",
+      "1 shot espresso"
+    ],
+    "instructions": [
+      "Brew regular coffee",
+      "Pull espresso shot",
+      "Add espresso to coffee",
+      "Stir and serve"
+    ],
+    "tips": "Also called Shot in the Dark - perfect for extra caffeine boost",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 24,
+    "name": "Dalgona Coffee",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "10 min",
+    "servings": 1,
+    "description": "Whipped coffee over milk",
+    "image": "https://th.bing.com/th/id/OIP.lKAAQYiumXutHeYqsfioVgHaE7?w=186&h=124&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 tablespoons instant coffee",
+      "2 tablespoons sugar",
+      "2 tablespoons hot water",
+      "240ml milk",
+      "Ice"
+    ],
+    "instructions": [
+      "Combine instant coffee, sugar, and hot water",
+      "Whip vigorously until thick and fluffy (3-5 minutes)",
+      "Fill glass with ice and milk",
+      "Spoon whipped coffee on top",
+      "Stir before drinking"
+    ],
+    "tips": "Use electric mixer for easier whipping",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 25,
+    "name": "Espresso Tonic",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Refreshing espresso with tonic water",
+    "image": "/images/mike-kenneally-zlwDJoKTuA8-unsplash.jpg",
+    "ingredients": [
+      "2 shots espresso",
+      "180ml tonic water",
+      "Ice",
+      "Lime wedge"
+    ],
+    "instructions": [
+      "Fill glass with ice",
+      "Pour tonic water over ice",
+      "Pull espresso shots",
+      "Slowly pour espresso over tonic",
+      "Garnish with lime wedge"
+    ],
+    "tips": "Use quality tonic water for best flavor balance",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["cheesecake_slice", "lemon_bars"]
+  },
+  {
+    "id": 26,
+    "name": "Maple Latte",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "7 min",
+    "servings": 1,
+    "description": "Latte sweetened with pure maple syrup",
+    "image": "https://th.bing.com/th/id/OIP.HMEIKygnOeBUCmzDseqCowHaE7?w=186&h=123&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml steamed milk",
+      "2 tablespoons pure maple syrup"
+    ],
+    "instructions": [
+      "Add maple syrup to cup",
+      "Pull espresso shots over syrup",
+      "Stir to combine",
+      "Add steamed milk",
+      "Top with foam"
+    ],
+    "tips": "Use Grade A Dark maple syrup for robust flavor",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["cinnamon_roll", "apple_pie", "red_velvet_cupcakes"]
+  },
+  {
+    "id": 27,
+    "name": "Coconut Milk Latte",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "7 min",
+    "servings": 1,
+    "description": "Dairy-free latte with coconut milk",
+    "image": "/images/nick-harsell-J6MtKLtX5HM-unsplash.jpg",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml coconut milk",
+      "1 tablespoon coconut sugar (optional)"
+    ],
+    "instructions": [
+      "Pull espresso shots",
+      "Steam coconut milk (be gentle, it's delicate)",
+      "Pour steamed coconut milk over espresso",
+      "Add coconut sugar if desired",
+      "Stir gently"
+    ],
+    "tips": "Use barista-style coconut milk for better foam",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 28,
+    "name": "Honey Cinnamon Latte",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "8 min",
+    "servings": 1,
+    "description": "Warm spiced latte with honey",
+    "image": "https://th.bing.com/th/id/OIP.EB0NB9K1hIHrV55tXLnqtAHaEK?w=186&h=104&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml steamed milk",
+      "1 tablespoon honey",
+      "1/4 teaspoon cinnamon"
+    ],
+    "instructions": [
+      "Mix honey and cinnamon in cup",
+      "Pull espresso shots over mixture",
+      "Stir well to dissolve honey",
+      "Add steamed milk",
+      "Dust with extra cinnamon"
+    ],
+    "tips": "Warm honey slightly for easier mixing",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd",
+    "pairings": ["cinnamon_roll", "blueberry_scone", "carrot_cake", "oatmeal_cookies"]
+  },
+  {
+    "id": 29,
+    "name": "Iced Mocha",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Cold chocolate coffee drink",
+    "image": "/images/pariwat-pannium-EIyVsrBb_BQ-unsplash.jpg",
+    "ingredients": [
+      "2 shots espresso",
+      "30ml chocolate syrup",
+      "240ml cold milk",
+      "Ice",
+      "Whipped cream"
+    ],
+    "instructions": [
+      "Add chocolate syrup to glass",
+      "Fill with ice",
+      "Pull espresso shots over ice",
+      "Add cold milk",
+      "Stir well",
+      "Top with whipped cream"
+    ],
+    "tips": "Mix chocolate and espresso before adding ice for better blending",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 30,
+    "name": "Pumpkin Spice Latte",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "10 min",
+    "servings": 1,
+    "description": "Fall favorite with pumpkin and spices",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml steamed milk",
+      "2 tablespoons pumpkin puree",
+      "2 tablespoons sugar",
+      "1/2 teaspoon pumpkin pie spice",
+      "Whipped cream"
+    ],
+    "instructions": [
+      "Mix pumpkin puree, sugar, and spice in saucepan",
+      "Add milk and heat while stirring",
+      "Steam until hot and frothy",
+      "Pull espresso shots into cup",
+      "Pour pumpkin milk over espresso",
+      "Top with whipped cream and spice"
+    ],
+    "tips": "Make pumpkin spice mix in advance for quick preparation",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 31,
+    "name": "Chai Latte",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "10 min",
+    "servings": 1,
+    "description": "Spiced tea latte",
+    "image": "/images/pariwat-pannium-hSzj4_H7JyI-unsplash.jpg",
+    "ingredients": [
+      "1 chai tea bag or 1 tablespoon loose chai",
+      "120ml hot water",
+      "240ml steamed milk",
+      "Honey to taste"
+    ],
+    "instructions": [
+      "Steep chai in hot water for 5 minutes",
+      "Remove tea bag",
+      "Add honey and stir",
+      "Steam milk until frothy",
+      "Pour steamed milk over chai",
+      "Dust with cinnamon"
+    ],
+    "tips": "Use concentrated chai for stronger flavor",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 32,
+    "name": "Bulletproof Coffee",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Coffee blended with butter and MCT oil",
+    "image": "data:image/webp;base64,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",
+    "ingredients": [
+      "240ml hot brewed coffee",
+      "1 tablespoon grass-fed butter",
+      "1 tablespoon MCT oil or coconut oil"
+    ],
+    "instructions": [
+      "Brew coffee",
+      "Add butter and oil to blender",
+      "Pour hot coffee into blender",
+      "Blend on high for 20-30 seconds until frothy",
+      "Pour into mug and serve"
+    ],
+    "tips": "Blending is essential for proper emulsification",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 33,
+    "name": "Mazagran",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Portuguese iced coffee with lemon",
+    "image": "/images/ross-parmly-IWZX30xASYQ-unsplash.jpg",
+    "ingredients": [
+      "120ml strong espresso",
+      "Ice cubes",
+      "Lemon slice",
+      "Sugar to taste",
+      "Cold water"
+    ],
+    "instructions": [
+      "Brew strong espresso and let cool",
+      "Fill glass with ice",
+      "Pour espresso over ice",
+      "Add cold water to taste",
+      "Squeeze lemon slice and drop in",
+      "Sweeten if desired"
+    ],
+    "tips": "The lemon adds a surprising refreshing twist",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 34,
+    "name": "Café Bombón",
+    "type": "specialty",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Spanish coffee with condensed milk",
+    "image": "https://th.bing.com/th/id/OIP.HOZeDkRgWcKroyRpZ1TeBwHaFS?w=251&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "1 shot espresso",
+      "Equal parts sweetened condensed milk"
+    ],
+    "instructions": [
+      "Pour condensed milk into small glass",
+      "Pull espresso shot",
+      "Slowly pour espresso over condensed milk",
+      "Serve in clear glass to show layers",
+      "Stir before drinking"
+    ],
+    "tips": "The layered presentation is traditional",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 35,
+    "name": "Café Cubano",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 2,
+    "description": "Sweet Cuban espresso",
+    "image": "/images/thomas-vimare-7ZkoxdZLrog-unsplash.jpg",
+    "ingredients": [
+      "2 shots espresso",
+      "2 tablespoons sugar"
+    ],
+    "instructions": [
+      "Add sugar to cup",
+      "Pull first few drops of espresso over sugar",
+      "Whip sugar and espresso into paste",
+      "Pull remaining espresso",
+      "Pour espresso over sugar paste",
+      "Stir and serve"
+    ],
+    "tips": "The whipped sugar creates espuma (foam)",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 36,
+    "name": "Ristretto",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Short, concentrated espresso shot",
+    "image": "https://th.bing.com/th/id/OIP.K9-rNDq3Z6MhpEPJyIOfmQHaE8?w=260&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "18-20g finely ground coffee",
+      "15-20ml hot water"
+    ],
+    "instructions": [
+      "Use same amount of coffee as regular espresso",
+      "Extract for 15-20 seconds only",
+      "Yield should be 15-20ml",
+      "Serve immediately"
+    ],
+    "tips": "Sweeter and more concentrated than regular espresso",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 37,
+    "name": "Lungo",
+    "type": "espresso",
+    "difficulty": "medium",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Long espresso shot",
+    "image": "/images/toa-heftiba-1CAFw4Yz_4w-unsplash.jpg",
+    "ingredients": [
+      "18-20g finely ground coffee",
+      "60ml hot water"
+    ],
+    "instructions": [
+      "Use same amount of coffee as regular espresso",
+      "Extract for 40-50 seconds",
+      "Yield should be 60ml",
+      "Serve immediately"
+    ],
+    "tips": "More bitter than regular espresso due to longer extraction",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 38,
+    "name": "Café Zorro",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Double espresso with hot water",
+    "image": "https://th.bing.com/th/id/OIP.VQqd-m2JWSoC8GgpkhgI0gHaEO?w=296&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots espresso",
+      "Equal parts hot water"
+    ],
+    "instructions": [
+      "Pull double espresso shot",
+      "Add equal amount of hot water",
+      "Stir gently",
+      "Serve immediately"
+    ],
+    "tips": "Stronger than Americano, milder than straight espresso",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 39,
+    "name": "Shakerato",
+    "type": "cold",
+    "difficulty": "easy",
+    "prepTime": "5 min",
+    "servings": 1,
+    "description": "Italian shaken iced espresso",
+    "image": "/images/toa-heftiba-WsDF95mSUsI-unsplash.jpg",
+    "ingredients": [
+      "2 shots hot espresso",
+      "1 tablespoon simple syrup",
+      "Ice cubes"
+    ],
+    "instructions": [
+      "Pull espresso shots",
+      "Add espresso, syrup, and ice to cocktail shaker",
+      "Shake vigorously for 15-20 seconds",
+      "Strain into chilled glass",
+      "Serve immediately with foam on top"
+    ],
+    "tips": "Shaking creates a beautiful frothy layer",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  },
+  {
+    "id": 40,
+    "name": "Café Breve",
+    "type": "espresso",
+    "difficulty": "easy",
+    "prepTime": "7 min",
+    "servings": 1,
+    "description": "Latte made with half-and-half",
+    "image": "https://th.bing.com/th/id/OIP.XXeQkVY3-R2MaYHVCgR2jgHaE8?w=243&h=180&c=7&r=0&o=7&cb=ucfimg2&dpr=1.3&pid=1.7&rm=3&ucfimg=1",
+    "ingredients": [
+      "2 shots espresso",
+      "240ml half-and-half"
+    ],
+    "instructions": [
+      "Pull espresso shots",
+      "Steam half-and-half until frothy",
+      "Pour steamed half-and-half over espresso",
+      "Top with foam",
+      "Serve immediately"
+    ],
+    "tips": "Richer and creamier than regular latte",
+    "video": "https://www.youtube.com/embed/_q1ZLrxH5Nk?si=JhfL5SwBWnaQEmhd"
+  }
+]
